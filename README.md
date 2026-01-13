@@ -1,6 +1,6 @@
 # 💰 Salary Transparency Overlay
 
-A Chrome extension that reveals estimated salary ranges on job listings when companies don't disclose them. Works on LinkedIn and Indeed.
+A Chrome extension that reveals estimated salary ranges on LinkedIn job listings when companies don't disclose them.
 
 ![Chrome Web Store](https://img.shields.io/badge/Chrome-Extension-green?logo=googlechrome)
 ![License](https://img.shields.io/badge/License-MIT-blue)
@@ -9,11 +9,11 @@ A Chrome extension that reveals estimated salary ranges on job listings when com
 ## ✨ Features
 
 - **Automatic Salary Estimation** - Displays estimated salary ranges based on job title, company, and location
-- **Multi-Platform Support** - Works on LinkedIn Jobs and Indeed
-- **Smart Detection** - Only shows estimates when salary isn't already disclosed
+- **LinkedIn Integration** - Works seamlessly on LinkedIn Jobs
+- **Smart Detection** - Only shows estimates when salary isn't already disclosed by the employer
 - **Location-Aware** - Adjusts estimates based on cost of living by location
 - **Confidence Scoring** - Shows how confident the estimate is
-- **Customizable** - Toggle overlays, change position, highlight jobs missing salary info
+- **Multi-Currency Support** - View salaries in USD, EUR, GBP, CAD, or AUD
 
 ## 📸 Screenshots
 
@@ -29,7 +29,7 @@ A Chrome extension that reveals estimated salary ranges on job listings when com
 ### Manual Installation (Developer Mode)
 1. Download or clone this repository
    ```bash
-   git clone https://github.com/yourusername/salary-transparency-overlay.git
+   git clone https://github.com/bryhuang9/salary-transparency-overlay.git
    ```
 2. Open Chrome and navigate to `chrome://extensions/`
 3. Enable **Developer mode** (toggle in top right)
@@ -76,11 +76,7 @@ salary-transparency-overlay/
 
 | Site | Status | Features |
 |------|--------|----------|
-| LinkedIn Jobs | ✅ Supported | Job cards, job details panel |
-| Indeed | ✅ Supported | Search results, job cards |
-| Glassdoor | ✅ Supported | Job listings, job details |
-| ZipRecruiter | ✅ Supported | Job cards, job details |
-| Wellfound | ✅ Supported | Startup jobs, company pages |
+| LinkedIn Jobs | ✅ Supported | Job details panel with salary overlay |
 
 ## ⚙️ Configuration
 
@@ -90,8 +86,6 @@ Click the extension icon to access settings:
 |---------|-------------|
 | **Enable/Disable** | Turn the extension on or off |
 | **Show Overlay** | Toggle salary estimate display |
-| **Highlight Missing** | Mark jobs that don't disclose salary |
-| **Overlay Position** | Inline or tooltip |
 | **Currency** | USD, EUR, GBP, CAD, AUD |
 
 ## 🔒 Privacy
@@ -160,8 +154,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📬 Contact
 
-- **Issues**: [GitHub Issues](https://github.com/yourusername/salary-transparency-overlay/issues)
-- **Twitter**: [@yourusername](https://twitter.com/yourusername)
+- **Issues**: [GitHub Issues](https://github.com/bryhuang9/salary-transparency-overlay/issues)
 
 ---
 
