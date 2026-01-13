@@ -1,0 +1,271 @@
+/* Salary Transparency Overlay - Content Styles */
+
+/* Main overlay container */
+.sto-salary-overlay {
+  margin: 8px 0;
+  animation: sto-fade-in 0.3s ease-out;
+}
+
+@keyframes sto-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Salary badge */
+.sto-salary-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+  font-size: 13px;
+  box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
+  position: relative;
+}
+
+.sto-salary-badge:hover {
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+}
+
+/* Icon styling */
+.sto-salary-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  padding: 4px;
+}
+
+.sto-salary-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Content area */
+.sto-salary-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sto-salary-range {
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: -0.01em;
+}
+
+.sto-salary-meta {
+  display: flex;
+  gap: 8px;
+  font-size: 11px;
+  opacity: 0.9;
+}
+
+.sto-salary-median {
+  font-weight: 500;
+}
+
+.sto-confidence {
+  padding: 1px 6px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  font-size: 10px;
+}
+
+/* Info icon */
+.sto-info-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: help;
+  opacity: 0.7;
+  transition: opacity 0.2s;
+}
+
+.sto-info-icon:hover {
+  opacity: 1;
+}
+
+.sto-info-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* Job details panel specific styling */
+.sto-details .sto-salary-badge {
+  padding: 12px 16px;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.sto-details .sto-salary-range {
+  font-size: 16px;
+}
+
+.sto-details .sto-salary-meta {
+  font-size: 12px;
+}
+
+/* Card specific styling */
+.sto-card {
+  margin-top: 6px;
+}
+
+.sto-card .sto-salary-badge {
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+.sto-card .sto-salary-range {
+  font-size: 13px;
+}
+
+.sto-card .sto-salary-meta {
+  font-size: 10px;
+  gap: 6px;
+}
+
+/* Highlight for jobs that already have salary */
+.sto-has-salary {
+  position: relative;
+}
+
+.sto-has-salary::after {
+  content: '✓';
+  position: absolute;
+  right: -18px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #10b981;
+  font-size: 12px;
+}
+
+/* Low confidence warning style */
+.sto-low-confidence .sto-salary-badge {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.25);
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .sto-salary-badge {
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.4);
+  }
+}
+
+/* LinkedIn specific overrides */
+.jobs-search-results-list .sto-salary-overlay {
+  margin-left: 0;
+}
+
+.jobs-unified-top-card .sto-salary-overlay {
+  margin-top: 16px;
+}
+
+/* Indeed specific overrides */
+.job_seen_beacon .sto-salary-overlay {
+  margin-top: 8px;
+}
+
+.resultContent .sto-salary-overlay {
+  margin-top: 6px;
+}
+
+/* Tooltip styles */
+.sto-tooltip {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1f2937;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 11px;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s, visibility 0.2s;
+  z-index: 10000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.sto-tooltip::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: #1f2937;
+}
+
+.sto-salary-badge:hover .sto-tooltip {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Refresh button */
+.sto-refresh-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: 8px;
+  transition: all 0.2s;
+  font-family: inherit;
+  animation: sto-pulse 1.5s ease-in-out infinite;
+}
+
+.sto-refresh-btn:hover {
+  background: rgba(255, 255, 255, 0.4);
+  transform: scale(1.02);
+}
+
+.sto-refresh-btn svg {
+  width: 12px;
+  height: 12px;
+}
+
+@keyframes sto-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0);
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sto-salary-badge {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .sto-salary-range {
+    font-size: 13px;
+  }
+
+  .sto-salary-meta {
+    flex-direction: column;
+    gap: 2px;
+  }
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salary Transparency Overlay</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M12 6v12M8 10h8M8 14h8"></path>
+        </svg>
+        <h1>Salary Transparency</h1>
+      </div>
+      <div class="toggle-container">
+        <label class="toggle">
+          <input type="checkbox" id="enableToggle" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+    </header>
+
+    <!-- Status -->
+    <div class="status-bar" id="statusBar">
+      <span class="status-dot"></span>
+      <span class="status-text">Active on this page</span>
+    </div>
+
+    <!-- Main Settings -->
+    <section class="settings-section">
+      <h2>Display Settings</h2>
+      
+      <div class="setting-item">
+        <div class="setting-info">
+          <span class="setting-label">Show Overlay</span>
+          <span class="setting-desc">Display salary estimates on job listings</span>
+        </div>
+        <label class="toggle">
+          <input type="checkbox" id="showOverlay" checked>
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-item">
+        <div class="setting-info">
+          <span class="setting-label">Currency</span>
+        </div>
+        <select id="currency" class="select-input">
+          <option value="USD">USD ($)</option>
+          <option value="EUR">EUR (€)</option>
+          <option value="GBP">GBP (£)</option>
+          <option value="CAD">CAD (C$)</option>
+          <option value="AUD">AUD (A$)</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <a href="#" id="feedbackLink" class="footer-link">Send Feedback</a>
+      <span class="divider">•</span>
+      <a href="#" id="aboutLink" class="footer-link">About</a>
+      <span class="divider">•</span>
+      <span class="version">v1.0.0</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
